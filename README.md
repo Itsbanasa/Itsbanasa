@@ -1,7 +1,15 @@
-<!-- Hero -->
 <div align="center">
 
-<h1>Narendra Singh Rajput</h1>
+<a href="https://github.com/Itsbanasa">
+  <img src="readme--image.png" alt="Banner" width="100%">
+</a>
+
+<!-- 
+<a href="https://github.com/Itsbanasa">
+  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="80" alt="Animation">
+</a>
+
+Hi, I'm Narendra 👋 -->
 
 <p>
 B.Tech CSE '28 @ Medi-Caps University • Full-Stack Developer & Problem Solver<br/>
@@ -10,15 +18,12 @@ Building practical web applications, practicing DSA, and shipping clean systems.
 
 <p>
 📍 Indore, India &nbsp;•&nbsp;
-<img src="https://komarev.com/ghpvc/?username=itsbanasa&label=views&color=0e75b6&style=flat" />
+<img src="https://komarev.com/ghpvc/?username=itsbanasa&label=views&color=0e75b6&style=flat" alt="Profile views" />
 </p>
 
 </div>
 
 ---
-
-<!-- Visual Divider -->
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0e75b6&height=2" />
 
 ## Engineering Approach
 <table>
@@ -26,17 +31,17 @@ Building practical web applications, practicing DSA, and shipping clean systems.
 <td width="50%">
 
 **How I build**
-- Full-stack web apps with clean architecture  
-- Algorithmic problem-solving in Java, C++, and Python  
-- Rapid prototyping with modern AI & cloud workflows  
+- Full-stack web apps with clean architecture
+- Algorithmic problem-solving in Java, C++, and Python
+- Rapid prototyping with modern AI & cloud workflows
 
 </td>
 <td width="50%">
 
 **What I avoid**
-- Over-engineered solutions for simple problems  
-- Buzzword-heavy pitches without working code  
-- Hype-only or “idea-stage-only” projects  
+- Over-engineered solutions for simple problems
+- Buzzword-heavy pitches without working code
+- Hype-only or "idea-stage-only" projects
 
 </td>
 </tr>
@@ -69,13 +74,13 @@ Building practical web applications, practicing DSA, and shipping clean systems.
 ---
 
 ## Collaboration
-I’m open to collaborating on:
-- Full-stack web applications and backend APIs  
-- Developer utilities and automation workflows  
-- Applied AI prototypes and research-backed builds  
+I'm open to collaborating on:
+- Full-stack web applications and backend APIs
+- Developer utilities and automation workflows
+- Applied AI prototypes and research-backed builds
 
-**Only if the work involves real problem solving.**  
-No hype-only or “idea-stage-only” projects.
+**Only if the work involves real problem solving.**
+No hype-only or "idea-stage-only" projects.
 
 ---
 
@@ -100,8 +105,8 @@ No hype-only or “idea-stage-only” projects.
 ## Activity & Problem Solving
 <div align="center">
 
-<img height="165em" src="https://github-readme-stats.vercel.app/api?username=itsbanasa&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsbanasa&layout=compact&theme=tokyonight&hide_border=true" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=itsbanasa&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsbanasa&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" />
 
 <br/><br/>
 
@@ -109,7 +114,7 @@ No hype-only or “idea-stage-only” projects.
 
 <br/><br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=itsbanasa&theme=tokyo-night&hide_border=true" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=itsbanasa&theme=tokyo-night&hide_border=true" alt="Activity graph" />
 
 </div>
 
