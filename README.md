@@ -4,15 +4,14 @@
 <h1>Narendra Singh Rajput</h1>
 
 <p>
-CSE undergraduate working on fundamentals, DSA, and practical problem-solving.<br/>
-Learning in public. Shipping small. Improving consistently.
+B.Tech CSE '28 @ Medi-Caps University • Full-Stack Developer & Problem Solver<br/>
+Building practical web applications, practicing DSA, and shipping clean systems.
 </p>
 
 <p>
-📍 Indore, India
-</p>
-
+📍 Indore, India &nbsp;•&nbsp;
 <img src="https://komarev.com/ghpvc/?username=itsbanasa&label=views&color=0e75b6&style=flat" />
+</p>
 
 </div>
 
@@ -21,23 +20,23 @@ Learning in public. Shipping small. Improving consistently.
 <!-- Visual Divider -->
 <img src="https://capsule-render.vercel.app/api?type=rect&color=0e75b6&height=2" />
 
-## Reality Check
+## Engineering Approach
 <table>
 <tr>
 <td width="50%">
 
-**What this profile is**
-- A log of learning and experimentation  
-- DSA practice and small utilities  
-- Incomplete projects that evolve over time  
+**How I build**
+- Full-stack web apps with clean architecture  
+- Algorithmic problem-solving in Java, C++, and Python  
+- Rapid prototyping with modern AI & cloud workflows  
 
 </td>
 <td width="50%">
 
-**What this profile is not**
-- A portfolio of polished products  
-- Proof of expertise  
-- Buzzword-heavy showcase  
+**What I avoid**
+- Over-engineered solutions for simple problems  
+- Buzzword-heavy pitches without working code  
+- Hype-only or “idea-stage-only” projects  
 
 </td>
 </tr>
@@ -45,15 +44,25 @@ Learning in public. Shipping small. Improving consistently.
 
 ---
 
-## Current Focus
+## Shipped & Built
+
+| Project | What It Does | Stack | Links |
+| :--- | :--- | :--- | :--- |
+| **HotelPro** | Full-stack hospitality management system with separate guest booking and admin control portals. | `MERN` `REST API` `Vercel` | [Live Demo](https://hotelpro-narendra.vercel.app) |
+| **Auralyn** | Student support platform combining real-time speech-to-text transcription with relational data storage. | `Node.js` `PostgreSQL` `Speech API` | [Live Demo](https://auralyn-nsr.vercel.app) • [Source](https://github.com/Itsbanasa/Auralyn) |
+| **SigmaUncle** | End-to-end food delivery system architecture, documented with full SRS, DFD, and UML models. | `System Design` `UML` `Full-Stack` | [GitHub](https://github.com/Itsbanasa) |
+
+---
+
+## Current Focus & Milestones
 <div align="center">
 
-| Area | Status |
-|-----|--------|
-| Data Structures & Algorithms (Java) | Actively practicing |
-| Python scripting & automation | Exploring |
-| Web fundamentals | Improving |
-| Deep Learning | Exploring |
+| Track | Focus |
+| :--- | :--- |
+| **Full-Stack Engineering** | Building and deploying scalable MERN & PostgreSQL applications |
+| **DSA & Competitive Coding** | Consistent problem solving across Arrays, Trees, Graphs, and DP |
+| **AI & Cloud Systems** | 36-Hour AI Hackathon Finalist (Multimodal Vision-Language) • Salesforce Catalyst |
+| **Campus & Community** | Science Club (Astronomy Team) @ Medi-Caps University |
 
 </div>
 
@@ -61,45 +70,46 @@ Learning in public. Shipping small. Improving consistently.
 
 ## Collaboration
 I’m open to collaborating on:
-- Small software projects  
-- Automation scripts  
-- Research or experimentation focused work  
+- Full-stack web applications and backend APIs  
+- Developer utilities and automation workflows  
+- Applied AI prototypes and research-backed builds  
 
 **Only if the work involves real problem solving.**  
 No hype-only or “idea-stage-only” projects.
 
 ---
 
-## Tools I Actually Use
+## Stack & Tools
 <div align="center">
 
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" width="42"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="42"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="42"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="42"/>
-<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="42"/>
-<!-- <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" width="42"/> -->
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" title="Java"/> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/cplusplus/cplusplus-original.svg" width="40" title="C++"/> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" title="Python"/> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" title="JavaScript"/> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" title="React"/> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" width="40" title="Node.js"/> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" title="MongoDB"/> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" title="PostgreSQL"/> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/salesforce/salesforce-original.svg" width="40" title="Salesforce"/> &nbsp;
+<img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" title="Git"/>
 
 </div>
 
 ---
 
-## Activity (Raw, Unfiltered)
+## Activity & Problem Solving
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=itsbanasa&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api?username=itsbanasa&show_icons=true&theme=tokyonight&hide_border=true" />
+<img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsbanasa&layout=compact&theme=tokyonight&hide_border=true" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=itsbanasa&layout=compact&theme=tokyonight&hide_border=true" />
+<br/><br/>
 
-<!-- <img src="https://github-readme-streak-stats.herokuapp.com/?user=itsbanasa&theme=tokyonight&hide_border=true" /> -->
+<img src="https://leetcard.jacoblin.cool/narrrendraa?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="LeetCode Stats" />
 
-## Contribution Activity
+<br/><br/>
 
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=itsbanasa&theme=tokyo-night&hide_border=true" />
- 
-</p>
-
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=itsbanasa&theme=tokyo-night&hide_border=true" />
 
 </div>
 
@@ -109,10 +119,10 @@ No hype-only or “idea-stage-only” projects.
 <div align="center">
 
 <a href="https://github.com/Itsbanasa">GitHub</a> •
-<a href="https://www.geeksforgeeks.org/profile/narendrara7hca">GeeksforGeeks</a> •
 <a href="https://www.linkedin.com/in/itsbanasa">LinkedIn</a> •
-<a href="https://www.codechef.com/users/narendraa">CodeChef</a> •
 <a href="https://leetcode.com/u/narrrendraa">LeetCode</a> •
+<a href="https://www.geeksforgeeks.org/profile/narendrara7hca">GeeksforGeeks</a> •
+<a href="https://www.codechef.com/users/narendraa">CodeChef</a> •
 <a href="https://www.hackerrank.com/itsbanasa">HackerRank</a>
 
 </div>
@@ -121,7 +131,7 @@ No hype-only or “idea-stage-only” projects.
 
 <div align="center">
 <sub>
-This profile prioritizes clarity over marketing.<br/>
-If something here helps you, you may use it.
+This profile prioritizes clarity and working code over marketing.<br/>
+If something here helps you, feel free to use it.
 </sub>
 </div>
